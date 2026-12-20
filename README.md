@@ -71,11 +71,30 @@ Construyo interfaces y aplicaciones web, aprendiendo en el proceso. Soy de Perú
 
 </div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Public%20repos-49-161B22?style=flat-square&labelColor=0D1117" alt="49 public repositories">
-  <img src="https://img.shields.io/github/followers/carlos5845?style=flat-square&color=161B22&labelColor=0D1117&label=Followers" alt="GitHub followers">
-  <img src="https://img.shields.io/github/stars/carlos5845?affiliations=OWNER&style=flat-square&color=161B22&labelColor=0D1117&label=Stars" alt="GitHub stars">
-</p>
+<table align="center" width="100%" border="0" cellpadding="14" cellspacing="0" bgcolor="#161B22">
+  <tr>
+    <td colspan="2" align="center" bgcolor="#161B22">
+      <strong>GitHub en números</strong><br>
+      <sub>Métricas dinámicas del perfil</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" bgcolor="#161B22">
+      <img src="https://img.shields.io/github/stars/carlos5845?affiliations=OWNER&amp;style=for-the-badge&amp;color=A8F527&amp;labelColor=0D1117&amp;label=Stars" alt="Stars: estrellas en repositorios propios">
+    </td>
+    <td align="center" width="50%" bgcolor="#161B22">
+      <img src="https://img.shields.io/badge/dynamic/json.svg?label=Contributions&amp;query=%24.total.lastYear&amp;url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2Fcarlos5845%3Fy%3Dlast&amp;color=A8F527&amp;labelColor=0D1117&amp;style=for-the-badge" alt="Contributions: contribuciones durante los últimos 12 meses">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" bgcolor="#161B22">
+      <img src="https://img.shields.io/badge/dynamic/json.svg?label=Public%20repos&amp;query=%24.public_repos&amp;url=https%3A%2F%2Fapi.github.com%2Fusers%2Fcarlos5845&amp;color=A8F527&amp;labelColor=0D1117&amp;style=for-the-badge" alt="Public repos: repositorios públicos">
+    </td>
+    <td align="center" width="50%" bgcolor="#161B22">
+      <img src="https://img.shields.io/github/followers/carlos5845?style=for-the-badge&amp;color=A8F527&amp;labelColor=0D1117&amp;label=Followers" alt="Followers: seguidores de GitHub">
+    </td>
+  </tr>
+</table>
 
 ---
 
