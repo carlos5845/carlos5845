@@ -2,7 +2,9 @@
 
 <img src="./assets/223093.gif" alt="Animación de bienvenida" width="100%">
 
-# Carlos David Quispe Chata
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Roboto&weight=700&size=28&duration=3000&pause=1600&color=F0F6FC&center=true&vCenter=true&width=800&height=55&lines=Carlos+David+Quispe+Chata" alt="Carlos David Quispe Chata, en Roboto bold">
+</h1>
 
 ### Frontend Developer · Perú 🇵🇪
 
@@ -70,7 +72,7 @@ Construyo interfaces y aplicaciones web, aprendiendo en el proceso. Soy de Perú
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/github/repo-count/carlos5845?style=flat-square&color=161B22&labelColor=0D1117&label=Public%20repos" alt="Public repository count">
+  <img src="https://img.shields.io/badge/Public%20repos-49-161B22?style=flat-square&labelColor=0D1117" alt="49 public repositories">
   <img src="https://img.shields.io/github/followers/carlos5845?style=flat-square&color=161B22&labelColor=0D1117&label=Followers" alt="GitHub followers">
   <img src="https://img.shields.io/github/stars/carlos5845?affiliations=OWNER&style=flat-square&color=161B22&labelColor=0D1117&label=Stars" alt="GitHub stars">
 </p>
@@ -82,7 +84,7 @@ Construyo interfaces y aplicaciones web, aprendiendo en el proceso. Soy de Perú
 ## Highlights
 
 <a href="https://github.com/carlos5845">
-  <img src="https://github-readme-stats.vercel.app/api?username=carlos5845&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=161B22&title_color=A8F527&text_color=F0F6FC&icon_color=A8F527" alt="Estadísticas de GitHub de Carlos" height="180">
+  <img src="https://github-readme-stats.vercel.app/api?username=carlos5845&show_icons=true&hide=commits&hide_border=true&bg_color=161B22&title_color=A8F527&text_color=F0F6FC&icon_color=A8F527" alt="Estadísticas de GitHub de Carlos" height="180">
 </a>
 <a href="https://github.com/carlos5845">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=carlos5845&layout=compact&langs_count=6&hide_border=true&bg_color=161B22&title_color=A8F527&text_color=F0F6FC" alt="Lenguajes más usados por Carlos" height="180">
