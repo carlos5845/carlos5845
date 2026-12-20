@@ -2,7 +2,7 @@
 
 <img src="./assets/223093.gif" alt="Animación de bienvenida" width="100%">
 
-# Hola, soy Carlos 👋
+# Carlos David Quispe Chata
 
 ### Frontend Developer · Perú 🇵🇪
 
@@ -23,49 +23,39 @@ Me gusta crear interfaces modernas, explorar nuevas tecnologías y convertir ide
 
 <div align="center">
 
-## Sobre mí
+## About
 
 </div>
 
-<table>
-  <tr>
-    <td width="60%" valign="top">
-      <h3>Un poco de contexto</h3>
-      <p>Soy Carlos, desarrollador frontend de <strong>Perú 🇵🇪</strong>. Disfruto diseñar interfaces, experimentar con tecnología y aprender mientras construyo.</p>
-      <p>Fuera del código me gustan los videojuegos, el anime, la música y un buen café. También estoy explorando cada vez más el desarrollo full-stack.</p>
-    </td>
-    <td width="40%" valign="top">
-      <h3>Ahora mismo</h3>
-      <p>🔎 Explorando <strong>UI · UX · animaciones · arquitectura</strong></p>
-      <p>📚 Aprendiendo sobre desarrollo <strong>full-stack</strong></p>
-      <p>🎧 Anime OST · lo-fi · rock</p>
-      <p>🎮 Red Dead Redemption 2</p>
-    </td>
-  </tr>
-</table>
+Construyo interfaces y aplicaciones web, aprendiendo en el proceso. Soy de Perú y disfruto explorar nuevas tecnologías y el desarrollo full-stack.
+
+- 🎨 Explorando UI, UX y animaciones.
+- 🎮 Videojuegos, anime y música fuera del código.
+- ☕ Siempre pensando en qué construir después.
 
 ---
 
 <div align="center">
 
-## Tecnologías y herramientas
+## Stack
 
-### Frontend
+### Lenguajes
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js y Tailwind CSS">
+  <img src="https://skillicons.dev/icons?i=ts,js,php,python,java,html,css&theme=dark" alt="TypeScript, JavaScript, PHP, Python, Java, HTML y CSS">
 </p>
 
-### Backend y datos
+<p align="center"><code>Macaulay2</code> · <code>Jupyter Notebook</code></p>
 
+### Frontend y backend
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,postgres,mysql,supabase&theme=dark" alt="Node.js, Express, Laravel, PostgreSQL, MySQL y Supabase">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,astro,tailwind,nodejs,express,laravel&theme=dark" alt="React, Next.js, Astro, Tailwind CSS, Node.js, Express y Laravel">
 </p>
 
-### Herramientas
+### Datos y herramientas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark" alt="Git, GitHub, Visual Studio Code y Docker">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,docker,git,github,vscode&theme=dark" alt="PostgreSQL, MySQL, Supabase, Docker, Git, GitHub y Visual Studio Code">
   <img src="https://img.shields.io/badge/Stripe-161B22?style=flat-square&logo=stripe&logoColor=A8F527" alt="Stripe">
 </p>
 
@@ -75,39 +65,21 @@ Me gusta crear interfaces modernas, explorar nuevas tecnologías y convertir ide
 
 <div align="center">
 
-## Proyectos destacados
+## Signals
 
 </div>
 
 <p align="center">
-  <a href="https://github.com/carlos5845/gestion_general">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=carlos5845&repo=gestion_general&hide_border=true&bg_color=161B22&title_color=A8F527&text_color=F0F6FC&icon_color=A8F527&border_radius=12" alt="Tarjeta del proyecto Gestión general" width="420">
-  </a>
-  <br>
-  Aplicación de gestión · <a href="https://gestion-general-mu.vercel.app">Ver sitio →</a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/carlos5845/porfolio-official">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=carlos5845&repo=porfolio-official&hide_border=true&bg_color=161B22&title_color=A8F527&text_color=F0F6FC&icon_color=A8F527&border_radius=12" alt="Tarjeta del proyecto Portfolio" width="420">
-  </a>
-  <br>
-  Portfolio personal · <a href="https://porfolio-official.vercel.app">Ver sitio →</a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/carlos5845/tienda-ofi">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=carlos5845&repo=tienda-ofi&hide_border=true&bg_color=161B22&title_color=A8F527&text_color=F0F6FC&icon_color=A8F527&border_radius=12" alt="Tarjeta del sistema de gestión de inventario">
-  </a>
-  <br>
-  Gestión de inventario, ventas y clientes
+  <img src="https://img.shields.io/github/repo-count/carlos5845?style=flat-square&color=161B22&labelColor=0D1117&label=Public%20repos" alt="Public repository count">
+  <img src="https://img.shields.io/github/followers/carlos5845?style=flat-square&color=161B22&labelColor=0D1117&label=Followers" alt="GitHub followers">
+  <img src="https://img.shields.io/github/stars/carlos5845?affiliations=OWNER&style=flat-square&color=161B22&labelColor=0D1117&label=Stars" alt="GitHub stars">
 </p>
 
 ---
 
 <div align="center">
 
-## GitHub
+## Highlights
 
 <a href="https://github.com/carlos5845">
   <img src="https://github-readme-stats.vercel.app/api?username=carlos5845&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=161B22&title_color=A8F527&text_color=F0F6FC&icon_color=A8F527" alt="Estadísticas de GitHub de Carlos" height="180">
@@ -116,34 +88,78 @@ Me gusta crear interfaces modernas, explorar nuevas tecnologías y convertir ide
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=carlos5845&layout=compact&langs_count=6&hide_border=true&bg_color=161B22&title_color=A8F527&text_color=F0F6FC" alt="Lenguajes más usados por Carlos" height="180">
 </a>
 
-<br>
-
-<img src="https://streak-stats.demolab.com?user=carlos5845&background=161B22&border=161B22&ring=A8F527&fire=A8F527&currStreakLabel=F0F6FC&sideLabels=F0F6FC&dates=8B949E" alt="Racha de contribuciones de Carlos">
-
 </div>
+
+---
+
+## Projects
+
+<details>
+<summary><strong>🚌 puno-movil</strong> · TypeScript</summary>
+
+Plataforma web de transporte público para la región Puno.
+
+[Ver repositorio](https://github.com/carlos5845/puno-movil) · [Ver sitio](https://puno-movil.vercel.app)
+</details>
+
+<details>
+<summary><strong>📐 gramatic</strong> · Macaulay2</summary>
+
+Repositorio académico y técnico con recursos de lingüística computacional.
+
+[Ver repositorio](https://github.com/carlos5845/gramatic)
+</details>
+
+<details>
+<summary><strong>🍽️ menu</strong> · TypeScript</summary>
+
+Proyecto web enfocado en una experiencia de menú digital.
+
+[Ver repositorio](https://github.com/carlos5845/menu) · [Ver sitio](https://menu-seven-brown.vercel.app)
+</details>
+
+<details>
+<summary><strong>🌐 porfolio-official</strong> · TypeScript</summary>
+
+Mi portfolio personal.
+
+[Ver repositorio](https://github.com/carlos5845/porfolio-official) · [Ver sitio](https://porfolio-official.vercel.app)
+</details>
+
+<details>
+<summary><strong>🏢 landing-agency</strong> · TypeScript</summary>
+
+Proyecto web para presentar una agencia digital.
+
+[Ver repositorio](https://github.com/carlos5845/landing-agency) · [Ver sitio](https://landing-agency-statcont.vercel.app)
+</details>
+
+<details>
+<summary><strong>🛰️ GIS-con-modelos-CNN</strong> · Python</summary>
+
+Exploración de modelos CNN aplicados al análisis geoespacial.
+
+[Ver repositorio](https://github.com/carlos5845/GIS-con-modelos-CNN)
+</details>
+
+---
+
+## Activity
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=carlos5845&theme=github-dark" alt="Actividad de contribuciones de Carlos">
+</p>
 
 ---
 
 <div align="center">
 
-## Un poco más allá del código
-
-🎌 **Anime:** One Piece · Jujutsu Kaisen · Attack on Titan
-
-🎮 **Juegos:** RDR2 · Elden Ring · Valorant
-
-🎧 **Música:** Rock · Lo-fi · Anime OST
-
-🇵🇪 **Perú:** Cultura · comida · paisajes
-
-<br>
+🎌 Anime · 🎮 Videojuegos · 🎧 Música · 🇵🇪 Perú
 
 ### `「夢は終わらない。」`
 
 **The dream never ends.**
 
 *Keep building worlds, one line at a time.*
-
-🇵🇪 **Hecho en Perú · Construido con curiosidad**
 
 </div>
