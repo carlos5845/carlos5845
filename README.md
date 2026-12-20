@@ -52,30 +52,22 @@ Me gusta crear interfaces modernas, explorar nuevas tecnologías y convertir ide
 
 ### Frontend
 
-<img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=A8F527" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=A8F527" alt="CSS3">
-<img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=A8F527" alt="JavaScript">
-<img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=A8F527" alt="TypeScript">
-<img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=A8F527" alt="React">
-<img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=next.js&logoColor=F0F6FC" alt="Next.js">
-<img src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=A8F527" alt="Tailwind CSS">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js y Tailwind CSS">
+</p>
 
 ### Backend y datos
 
-<img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=A8F527" alt="Node.js">
-<img src="https://img.shields.io/badge/Express-161B22?style=flat-square&logo=express&logoColor=F0F6FC" alt="Express">
-<img src="https://img.shields.io/badge/Laravel-161B22?style=flat-square&logo=laravel&logoColor=A8F527" alt="Laravel">
-<img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=A8F527" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=A8F527" alt="MySQL">
-<img src="https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=A8F527" alt="Supabase">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,postgres,mysql,supabase&theme=dark" alt="Node.js, Express, Laravel, PostgreSQL, MySQL y Supabase">
+</p>
 
 ### Herramientas
 
-<img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=A8F527" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=F0F6FC" alt="GitHub">
-<img src="https://img.shields.io/badge/VS_Code-161B22?style=flat-square&logo=visualstudiocode&logoColor=A8F527" alt="Visual Studio Code">
-<img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=A8F527" alt="Docker">
-<img src="https://img.shields.io/badge/Stripe-161B22?style=flat-square&logo=stripe&logoColor=A8F527" alt="Stripe">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark" alt="Git, GitHub, Visual Studio Code y Docker">
+  <img src="https://img.shields.io/badge/Stripe-161B22?style=flat-square&logo=stripe&logoColor=A8F527" alt="Stripe">
+</p>
 
 </div>
 
@@ -87,29 +79,29 @@ Me gusta crear interfaces modernas, explorar nuevas tecnologías y convertir ide
 
 </div>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🧩 Gestión general</h3>
-      <p>Proyecto de gestión para explorar soluciones web de principio a fin.</p>
-      <a href="https://gestion-general-mu.vercel.app">Ver sitio →</a>
-      ·
-      <a href="https://github.com/carlos5845/gestion_general">Código →</a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🌐 Portfolio</h3>
-      <p>Mi espacio para experimentar con interfaces, animaciones e interacciones.</p>
-      <a href="https://porfolio-official.vercel.app">Ver sitio →</a>
-      ·
-      <a href="https://github.com/carlos5845/porfolio-official">Código →</a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>📦 Gestión de inventario</h3>
-      <p>Aplicación para administrar inventario, ventas y clientes de una tienda.</p>
-      <a href="https://github.com/carlos5845/tienda-ofi">Ver repositorio →</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/carlos5845/gestion_general">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=carlos5845&repo=gestion_general&hide_border=true&bg_color=161B22&title_color=A8F527&text_color=F0F6FC&icon_color=A8F527&border_radius=12" alt="Tarjeta del proyecto Gestión general" width="420">
+  </a>
+  <br>
+  Aplicación de gestión · <a href="https://gestion-general-mu.vercel.app">Ver sitio →</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/carlos5845/porfolio-official">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=carlos5845&repo=porfolio-official&hide_border=true&bg_color=161B22&title_color=A8F527&text_color=F0F6FC&icon_color=A8F527&border_radius=12" alt="Tarjeta del proyecto Portfolio" width="420">
+  </a>
+  <br>
+  Portfolio personal · <a href="https://porfolio-official.vercel.app">Ver sitio →</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/carlos5845/tienda-ofi">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=carlos5845&repo=tienda-ofi&hide_border=true&bg_color=161B22&title_color=A8F527&text_color=F0F6FC&icon_color=A8F527&border_radius=12" alt="Tarjeta del sistema de gestión de inventario">
+  </a>
+  <br>
+  Gestión de inventario, ventas y clientes
+</p>
 
 ---
 
